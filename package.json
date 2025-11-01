@@ -1,0 +1,25 @@
+{
+    "name": "chainlink-solana-dapp",
+    "version": "2.0.0",
+    "description": "A Chainlink Oracle integration on Solana",
+    "scripts": {
+        "dev": "cd app && npm run dev",
+        "build": "anchor build && cd app && npm run build",
+        "test": "anchor test",
+        "test:app": "cd app && npm test",
+        "deploy": "anchor deploy"
+    },
+    "dependencies": {
+        "@coral-xyz/anchor": "^0.30.1",
+        "@solana/web3.js": "^1.95.0"
+    },
+    "devDependencies": {
+        "chai": "^4.5.0",
+        "mocha": "^10.7.0",
+        "ts-mocha": "^10.0.0",
+        "@types/chai": "^4.3.19",
+        "@types/mocha": "^10.0.7",
+        "typescript": "^5.6.0",
+        "@types/node": "^22.5.0"
+    }
+}
